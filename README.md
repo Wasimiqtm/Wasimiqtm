@@ -12,6 +12,7 @@ I build payment systems and I run payment operations. From 2021 to 2026 I design
 
 **Read more**
 - [CardEye payment gateway case study](https://wasimiqtm.com/projects/cardeye-payment-gateway)
+- [Building a payment gateway with multi-PSP routing](https://wasimiqtm.com/insights/payment-gateway-multi-psp-routing)
 - [Multi-PSP channel operations](https://wasimiqtm.com/projects/multi-psp-channel-operations)
 - [Multi-PSP strategy: when to move traffic and when to escalate](https://wasimiqtm.com/insights/multi-psp-routing-strategy)
 - [How to diagnose a low payment acceptance rate](https://wasimiqtm.com/insights/diagnose-low-payment-acceptance-rate)
